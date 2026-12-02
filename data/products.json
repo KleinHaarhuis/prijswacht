@@ -1,7 +1,7 @@
 {
   "status": {
-    "lastRun": "2026-12-01T07:06:52Z",
-    "nextRun": "2026-12-02T06:56:00Z"
+    "lastRun": "2026-12-02T07:06:12Z",
+    "nextRun": "2026-12-03T06:56:00Z"
   },
   "products": [
     {
@@ -16,29 +16,21 @@
       ],
       "links": [],
       "createdAt": "2026-11-15T15:54:00Z",
-      "checkedAt": "2026-12-01T07:06:52Z",
+      "checkedAt": "2026-12-02T07:06:12Z",
       "offers": [
         {
           "shop": "Bikeroutfit.de",
           "country": "DE",
-          "price": 204.9,
+          "price": 218.9,
           "url": "https://www.bikeroutfit.de/tcx-motorradstiefel-clima-2-surround-gtx.html",
           "inStock": null,
-          "note": "Gelijk aan gisteren (adviesprijs €319,98); maten vandaag niet zichtbaar, gisteren waren 46/47 niet leverbaar; gratis verzending vanaf €150"
-        },
-        {
-          "shop": "Otto.de (verkoper FC-Moto)",
-          "country": "DE",
-          "price": 243.19,
-          "url": "https://www.otto.de/p/tcx-clima-2-surround-gore-tex-s26-motorradstiefel-motorradstiefel-wasserdicht-S01JG01H/?variationId=S6CN6PL5Z8B3",
-          "inStock": false,
-          "note": "Nieuw (S26-versie, was €329); prijs voor maat 44; 46 niet aangeboden, 47 'leider ausverkauft'; gratis verzending"
+          "note": "Gestegen t.o.v. gisteren (€204,90 → €218,90; adviesprijs €319,98); maten 46/47 niet zichtbaar; gratis verzending vanaf €150"
         },
         {
           "shop": "bol.com BE (verkoper ChromeBurner NL)",
           "country": "BE",
           "price": 246.42,
-          "url": "https://www.bol.com/be/fr/p/tcx-clima-2-surround-gore-tex-zwart-gris-fonce-taille-41-botte/9300000151869179/",
+          "url": "https://www.bol.com/be/fr/p/tcx-clima-2-surround-gore-tex-zwart-gris-fonce-taille-40-botte/9300000151869172/",
           "inStock": null,
           "note": "Gelijk aan gisteren; prijs voor maat 40–42 (maat 45 €281,36); 46/47 niet in de maatlijst; gratis verzending"
         },
@@ -47,8 +39,8 @@
           "country": "DE",
           "price": 247.0,
           "url": "https://www.galaxus.de/en/s4/product/tcx-clima-2-surround-gtx-men-44-motorbike-boots-24160767",
-          "inStock": false,
-          "note": "Gelijk aan gisteren; prijs van maat 48, geen prijs voor 46/47; maat 46 'currently out of stock'"
+          "inStock": null,
+          "note": "Gelijk aan gisteren; prijs van maat 48 (maat 40 €259); 46/47 niet zichtbaar; maat 44 uitverkocht"
         },
         {
           "shop": "Toms Motorradshop",
@@ -56,7 +48,7 @@
           "price": 259.95,
           "url": "https://toms-motorradshop.de/stiefel/touring/15303/tcx-clima-2-surround-gore-tex-stiefel-schwarz",
           "inStock": null,
-          "note": "Nieuw (adviesprijs €329,95); met code CW20 (-20%, t/m 6 dec) ca. €207,96; 46/47 in keuzelijst, voorraad niet zichtbaar; levertijd 5–7 werkdagen"
+          "note": "Gelijk aan gisteren ('Dein Preis'; pagina toont ook €324,94); met code CW20 (-20%, t/m 6 dec) ca. €207,96; 46/47 in keuzelijst, voorraad niet zichtbaar; levertijd 5–7 werkdagen"
         },
         {
           "shop": "Galaxus.nl",
@@ -70,9 +62,9 @@
           "shop": "Galaxus.be",
           "country": "BE",
           "price": 271.24,
-          "url": "https://www.galaxus.be/en/s4/product/tcx-clima-2-surround-gtx-men-44-motorbike-boots-24160767",
-          "inStock": false,
-          "note": "Gelijk aan gisteren; prijs van maat 48, geen prijs voor 46/47; 'currently out of stock'"
+          "url": "https://www.galaxus.be/en/s4/product/tcx-clima-2-surround-gtx-men-48-motorbike-boots-24160800",
+          "inStock": null,
+          "note": "Gelijk aan gisteren; prijs van maat 48 (2 stuks bij leverancier, levering 14–16/12); 46/47 niet zichtbaar; gratis verzending"
         },
         {
           "shop": "ChromeBurner.nl",
@@ -88,7 +80,7 @@
           "price": 299.95,
           "url": "https://enduro-store.de/tcx-motorrad-stiefel-clima-2-surround-gtx.html",
           "inStock": null,
-          "note": "Nieuw (adviesprijs €329,95); gratis verzending; voorraad 46/47 pas zichtbaar na maatkeuze"
+          "note": "Gelijk aan gisteren (adviesprijs €329,95); gratis verzending; voorraad 46/47 niet zichtbaar"
         }
       ],
       "history": [
@@ -139,6 +131,10 @@
         {
           "d": "2026-12-01",
           "p": 204.9
+        },
+        {
+          "d": "2026-12-02",
+          "p": 218.9
         }
       ]
     },
@@ -154,15 +150,15 @@
       ],
       "links": [],
       "createdAt": "2026-11-15T15:54:00Z",
-      "checkedAt": "2026-12-01T07:06:52Z",
+      "checkedAt": "2026-12-02T07:06:12Z",
       "offers": [
         {
           "shop": "Bikeroutfit",
           "country": "NL",
           "price": 149.99,
-          "url": "https://bikeroutfit.nl/en/revit-acre-h2o.html",
+          "url": "https://www.bikeroutfit.nl/nl/revit-acre-h2o.html",
           "inStock": null,
-          "note": "Gelijk aan gisteren (van €199,99); Army Green aangeboden, voorraad per maat alleen zichtbaar voor antraciet"
+          "note": "Gelijk aan gisteren (van €199,99); Army Green aangeboden, voorraad per maat alleen zichtbaar voor antraciet; gratis bezorging NL vanaf €50"
         },
         {
           "shop": "MotorKledingVoordeel.nl",
@@ -170,7 +166,7 @@
           "price": 159.99,
           "url": "https://www.motorkledingvoordeel.nl/revit-acre-h2o-motorlschoenen.html",
           "inStock": null,
-          "note": "Gelijk aan gisteren (-20% van €199,99); groen 46/47 op backorder, 2-5 werkdagen als leverancier voorraad heeft; gratis verzending vanaf €75"
+          "note": "Gelijk aan gisteren (-20% van €199,99, incl. btw); groen 46/47 op backorder, 2-5 werkdagen als leverancier voorraad heeft; gratis verzending vanaf €75"
         },
         {
           "shop": "ChromeBurner",
@@ -181,12 +177,12 @@
           "note": "Gelijk aan gisteren; Army Green; voorraad 46/47 niet zichtbaar ('e-mail bij beschikbaarheid')"
         },
         {
-          "shop": "Motorradland",
-          "country": "DE",
+          "shop": "EKO Motorwear",
+          "country": "BE",
           "price": 199.99,
-          "url": "https://motorradland.net/revit-acre-h2o-motorradstiefel",
+          "url": "https://www.eko-motorwear.com/en/boots/motorcycle-boots/11368801050101/acre-h2o/",
           "inStock": null,
-          "note": "Nieuw; Army Green, 46/47 in keuzelijst, 'sofort verfügbar' maar niet per maat bevestigd; verzendkosten extra"
+          "note": "Nieuw; winkel in Kontich (BE); kleur van deze variant niet benoemd op pagina (2 kleuren), getoonde variant: 46 op voorraad, 47 niet"
         },
         {
           "shop": "De Valkenier",
@@ -194,7 +190,7 @@
           "price": 199.99,
           "url": "https://www.de-valkenier.nl/product/revit-schoenen-acre-h2o/",
           "inStock": null,
-          "note": "Nieuw; legergroen in 46/47 aangeboden, voorraad telefonisch opvragen (0342 416 566)"
+          "note": "Gelijk aan gisteren; legergroen in 46/47 aangeboden, voorraad telefonisch opvragen (0342 416 566)"
         },
         {
           "shop": "Fortamoto",
@@ -205,20 +201,20 @@
           "note": "Gelijk aan gisteren ('vanaf'); voorraad pas zichtbaar na maatkeuze"
         },
         {
-          "shop": "Metal-Moto",
-          "country": "DE",
+          "shop": "Motor Venray",
+          "country": "NL",
           "price": 199.99,
-          "url": "https://metal-moto.de/products/rev-it-acre-h2o",
-          "inStock": false,
-          "note": "Gelijk aan gisteren; Army Green 46 en 47 uitverkocht"
+          "url": "https://shop.motorvenray.nl/schoenen/motorschoenen/fbr0938480-40-acre-h2o-army-green-green-fbr093-8480-40",
+          "inStock": null,
+          "note": "Nieuw; Army Green, incl. btw; 46/47 niet in winkelvoorraad maar leverbaar in 5 werkdagen"
         },
         {
           "shop": "Motorkledingstore.nl",
           "country": "NL",
           "price": 199.99,
           "url": "https://www.motorkledingstore.nl/revit-acre-h2o.html",
-          "inStock": false,
-          "note": "Duurder (gisteren €159,99); uitverkocht, 47 verwacht 15-01-2027, 46 verwacht 16-04-2027; gratis verzending"
+          "inStock": null,
+          "note": "Gelijk aan gisteren; voorraad groen niet zichtbaar, pagina toont uitverkocht met verwacht 47: 15-01-2027, 46: 16-04-2027; gratis verzending"
         },
         {
           "shop": "REV'IT! webshop",
@@ -234,7 +230,7 @@
           "price": 200.0,
           "url": "https://www.motozem.de/revit-acre-h2o-motorradstiefel-armeegrun-grun/",
           "inStock": null,
-          "note": "Gelijk aan gisteren; armeegrün; voorraad per maat niet zichtbaar; gratis verzending vanaf €79"
+          "note": "Gelijk aan gisteren; armeegrün; voorraad per maat niet zichtbaar; gratis verzending boven drempel"
         }
       ],
       "history": [
@@ -285,6 +281,10 @@
         {
           "d": "2026-12-01",
           "p": 149.99
+        },
+        {
+          "d": "2026-12-02",
+          "p": 149.99
         }
       ]
     },
@@ -300,23 +300,15 @@
       ],
       "links": [],
       "createdAt": "2026-11-15T16:30:00Z",
-      "checkedAt": "2026-12-01T07:06:52Z",
+      "checkedAt": "2026-12-02T07:06:12Z",
       "offers": [
-        {
-          "shop": "ChromeBurner",
-          "country": "DE",
-          "price": 202.93,
-          "url": "https://www.chromeburner.com/de/de/forma-terra-evo-low-brown-motorcycle-boots",
-          "inStock": null,
-          "note": "Gezakt van €231,92; bruin; 'Email me when available', voorraad 46/47 niet zichtbaar"
-        },
         {
           "shop": "Otto.de (verkoper FC-Moto)",
           "country": "DE",
           "price": 208.42,
           "url": "https://www.otto.de/p/forma-terra-evo-low-dry-wasserdichte-motorrad-stiefel-motorradstiefel-wasserdicht-wasserdicht-wechselbare-sohlen-S0QAF0TX/",
-          "inStock": true,
-          "note": "Gelijk aan gisteren (was €289,90); bruin; maat 46 leverbaar (levering vr 4 dec), 47 onbekend; gratis verzending"
+          "inStock": false,
+          "note": "Gelijk aan gisteren (was €289,90); bruin; gratis verzending; 46/47 nu niet meer zichtbaar op de pagina (alleen 44, uitverkocht), gisteren was 46 leverbaar"
         },
         {
           "shop": "Dafy-Moto BE",
@@ -324,7 +316,39 @@
           "price": 229.09,
           "url": "https://fr.dafy-moto.be/bottes-terra-evo-low-waterproof-forma.html",
           "inStock": false,
-          "note": "Gelijk aan gisteren (adviesprijs €289,99); nu online uitverkocht, gisteren was 46 nog leverbaar"
+          "note": "Gelijk aan gisteren (adviesprijs €289,99); bruin; 'actuellement dans le paddock' = online niet leverbaar"
+        },
+        {
+          "shop": "ChromeBurner",
+          "country": "DE",
+          "price": 231.92,
+          "url": "https://www.chromeburner.com/de/de/forma-terra-evo-low-brown-motorcycle-boots",
+          "inStock": null,
+          "note": "Gestegen van €202,93 naar €231,92; bruin; 'Email me when available', voorraad 46/47 niet zichtbaar"
+        },
+        {
+          "shop": "FC-Moto DE",
+          "country": "DE",
+          "price": 231.92,
+          "url": "https://www.fc-moto.com/de-de/p/forma-terra-evo-low-dry-wasserdichte-motorrad-stiefel-braun-38-FMA-FORC53W-24-38",
+          "inStock": true,
+          "note": "Nieuw; bruin; maat 46 op voorraad (€231,92), maat 47 uitverkocht (€246,13); verzending vanaf €4,99"
+        },
+        {
+          "shop": "FC-Moto NL",
+          "country": "NL",
+          "price": 231.92,
+          "url": "https://www.fc-moto.com/nl-nl/p/forma-terra-evo-low-dry-waterdichte-motorlaarzen-bruin-38-FMA-FORC53W-24-38",
+          "inStock": true,
+          "note": "Nieuw; Duitse winkel met NL-webwinkel; bruin; maat 46 op voorraad, 47 uitverkocht (€246,13); excl. verzending vanaf €6,99"
+        },
+        {
+          "shop": "FC-Moto BE",
+          "country": "BE",
+          "price": 231.92,
+          "url": "https://www.fc-moto.com/nl-be/p/forma-terra-evo-low-dry-waterdichte-motorlaarzen-bruin-38-FMA-FORC53W-24-38",
+          "inStock": true,
+          "note": "Nieuw; Duitse winkel met BE-webwinkel; bruin; maat 46 op voorraad, 47 uitverkocht (€246,13); excl. verzending vanaf €6,99"
         },
         {
           "shop": "Motorsport Klazienaveen",
@@ -340,15 +364,7 @@
           "price": 279.95,
           "url": "https://www.motorwinkel.nl/product/forma-terra-evo-low-dry-bruin-maat-39/",
           "inStock": null,
-          "note": "Gelijk aan gisteren; prijs van maat 39-pagina (46-pagina niet bereikbaar); gisteren waren 46/47 uitverkocht; gratis verzending vanaf €100"
-        },
-        {
-          "shop": "Galaxus.de",
-          "country": "DE",
-          "price": 283.17,
-          "url": "https://www.galaxus.de/en/s4/product/la-forma-terra-evo-low-wp-men-46-motorbike-boots-62176127",
-          "inStock": true,
-          "note": "Maat 46, nog 2 stuks bij externe verkoper (FR); levering 4-8 dec; gratis verzending"
+          "note": "Gelijk aan gisteren; prijs van maat 39-pagina, 46/47 niet vermeld (gisteren uitverkocht); gratis verzending vanaf €100"
         },
         {
           "shop": "bol.com BE (verkoper tradeinn)",
@@ -364,7 +380,15 @@
           "price": 284.77,
           "url": "https://www.bol.com/nl/nl/p/forma-terra-evo-low-bruin-maat-40/9200000123312131/",
           "inStock": false,
-          "note": "Gelijk aan gisteren; prijs voor maat 40; 46 en 47 niet leverbaar"
+          "note": "Gelijk aan gisteren; prijs voor maat 40; 46 en 47 'Niet leverbaar'"
+        },
+        {
+          "shop": "Galaxus.de",
+          "country": "DE",
+          "price": 286.25,
+          "url": "https://www.galaxus.de/en/s4/product/la-forma-terra-evo-low-wp-men-46-motorbike-boots-62176127",
+          "inStock": true,
+          "note": "Gestegen van €283,17; maat 46, nog 2 stuks bij externe verkoper (FR); levering 7-9 dec; gratis verzending; maat 47 uitverkocht"
         },
         {
           "shop": "Motozem.de",
@@ -372,7 +396,7 @@
           "price": 289.9,
           "url": "https://www.motozem.de/motorradstiefel-forma-terra-evo-low-braun/",
           "inStock": null,
-          "note": "Bruin; voorraad 46/47 pas zichtbaar na maatkeuze; gratis verzending vanaf €79"
+          "note": "Gelijk aan gisteren; bruin; voorraad 46/47 pas zichtbaar na maatkeuze; gratis verzending vanaf €79"
         }
       ],
       "history": [
@@ -423,6 +447,10 @@
         {
           "d": "2026-12-01",
           "p": 202.93
+        },
+        {
+          "d": "2026-12-02",
+          "p": 231.92
         }
       ]
     },
@@ -447,7 +475,7 @@
           "price": 1199.0,
           "url": "https://nl.manufactum.be/profitec-pro-300-a211201/",
           "inStock": false,
-          "note": "Zwart, echt de Pro 300 dual boiler; 'uitverkocht, niet langer beschikbaar' (was €1590) – lijkt uit het assortiment"
+          "note": "Zwart; opnieuw gecontroleerd op productpagina (NL en FR): €1199 (was €1590) maar 'Uitverkocht, niet langer beschikbaar' – niet te bestellen"
         },
         {
           "shop": "Topf & Pfanne",
@@ -455,15 +483,7 @@
           "price": 1435.0,
           "url": "https://www.topf-pfanne.de/espressomaschinen-und-zubehoer/siebtraegermaschienen/profitech-pro-300.html",
           "inStock": null,
-          "note": "Gelijk aan gisteren; alleen in de winkel te koop ('nur im Laden erhältlich')"
-        },
-        {
-          "shop": "Espresso Perfetto",
-          "country": "DE",
-          "price": 1495.0,
-          "url": "https://espressoperfetto.de/en/produkt/profitec-pro-300-dualboiler-schwarz/",
-          "inStock": true,
-          "note": "Mat zwart; direct leverbaar; verzending naar NL/BE €39"
+          "note": "Gelijk aan gisteren; kleur niet vermeld (foto's zwart); 'nur im Laden erhältlich', excl. verzending"
         },
         {
           "shop": "Moba Coffee",
@@ -471,15 +491,7 @@
           "price": 1499.0,
           "url": "https://www.mobacoffee.de/Profitec-Pro300-PID-Dualboiler-Schwarz",
           "inStock": true,
-          "note": "Mat zwart (Fast Heat); gratis verzending binnen DE"
-        },
-        {
-          "shop": "Caffista",
-          "country": "DE",
-          "price": 1499.0,
-          "url": "https://caffista.de/product/profitec-pro-300-black-cm500002-01/",
-          "inStock": true,
-          "note": "Full black; 'Vorrätig', levertijd op aanvraag"
+          "note": "Mat zwart (Fast Heat); gelijk aan gisteren; sofort verfügbar; gratis verzending binnen DE"
         },
         {
           "shop": "Stoll Espresso",
@@ -487,15 +499,15 @@
           "price": 1519.0,
           "url": "https://www.stoll-espresso.de/espressomaschinen/profitec/profitec-pro-300-dualboiler-pid-schwarz",
           "inStock": true,
-          "note": "Zwart; verzending in 1-3 dagen"
+          "note": "Zwart (Fast Heat); gelijk aan gisteren; levertijd 1-3 dagen"
         },
         {
           "shop": "Espresso Perfetto Den Haag",
           "country": "NL",
           "price": 1549.0,
-          "url": "https://www.espressoperfetto-denhaag.nl/product-category/espresso-machines/portafilter-machines/profitec/",
+          "url": "https://www.espressoperfetto-denhaag.nl/product/profitec-pro-300-dual-boiler/",
           "inStock": null,
-          "note": "Nieuw; prijs van de Profitec-overzichtspagina van de winkel (productpagina niet te openen); kleur onbekend"
+          "note": "Nu op echte productpagina bevestigd (gisteren categoriepagina); RVS/chroom; geen voorraadstatus vermeld"
         },
         {
           "shop": "Avola Coffeesystems",
@@ -503,7 +515,15 @@
           "price": 1549.01,
           "url": "https://www.en.avola-coffeesystems.de/profitec-pro-300-black-edition-dualboiler-espressomaschine-pro300-schwarz-matt-neu-fast-heat-up/8280983",
           "inStock": true,
-          "note": "Black Edition mat zwart; direct leverbaar; excl. verzending"
+          "note": "Black Edition mat zwart; gelijk aan gisteren; direct leverbaar; excl. verzending"
+        },
+        {
+          "shop": "Aromatico",
+          "country": "DE",
+          "price": 1585.0,
+          "url": "https://www.aromatico.de/en/p/profitec-pro-300?sku=106097",
+          "inStock": null,
+          "note": "Nieuw; uitvoering niet vermeld (RVS-behuizing genoemd); levertijd 1-3 werkdagen"
         },
         {
           "shop": "Espressissimo",
@@ -511,7 +531,15 @@
           "price": 1595.0,
           "url": "https://www.espressissimo.de/profitec-pro-300-dualboiler-siebtraegermaschine-in-schwarz/E15537",
           "inStock": true,
-          "note": "Nieuw; zwart; direct leverbaar, 1-3 werkdagen; excl. verzending"
+          "note": "Zwart; gelijk aan gisteren; sofort verfügbar, 1-3 werkdagen; excl. verzending"
+        },
+        {
+          "shop": "Kaffeemaschinenprofis Linden",
+          "country": "DE",
+          "price": 1595.0,
+          "url": "https://www.kaffeemaschinenprofis.de/produkt/profitec-pro-300-matt-schwarz",
+          "inStock": true,
+          "note": "Nieuw; mat zwart; sofort versandfertig, ca. 1-3 dagen"
         },
         {
           "shop": "ByVersloot",
@@ -519,15 +547,15 @@
           "price": 1595.0,
           "url": "https://byversloot.nl/koffie/profitec-pro-300-dual-boiler-espressomachine-in-mat-zwart.html",
           "inStock": false,
-          "note": "Mat zwart; niet op voorraad; gratis verzending vanaf €75"
+          "note": "Mat zwart; gelijk aan gisteren; niet op voorraad"
         },
         {
           "shop": "Koffiewarenhuis",
           "country": "NL",
           "price": 1599.0,
           "url": "https://www.koffiewarenhuis.nl/producten/profiitec-pro-300-mat-zwart",
-          "inStock": true,
-          "note": "Mat zwart; levertijd 5-10 werkdagen; gratis baristaset t.w.v. €119,90 (RVS-versie €1549, niet leverbaar)"
+          "inStock": null,
+          "note": "Mat zwart; gelijk aan gisteren; levertijd 5-10 werkdagen; gratis baristaset t.w.v. €119,90 (RVS-versie €1549, tijdelijk niet leverbaar)"
         },
         {
           "shop": "Barista Espresso",
@@ -535,7 +563,7 @@
           "price": 1621.95,
           "url": "https://barista-espresso.nl/products/profitec-pro-300",
           "inStock": null,
-          "note": "Duurder: was €1456,95 (Black Week voorbij); zwart; levering 12-18 werkdagen"
+          "note": "Zwart standaard; gelijk aan gisteren; bestelartikel, levering 12-18 werkdagen via Zweeds magazijn"
         }
       ],
       "history": [
@@ -578,9 +606,13 @@
         {
           "d": "2026-12-01",
           "p": 1435.0
+        },
+        {
+          "d": "2026-12-02",
+          "p": 1435.0
         }
       ],
-      "checkedAt": "2026-12-01T07:06:52Z"
+      "checkedAt": "2026-12-02T07:06:12Z"
     }
   ]
 }
