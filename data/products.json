@@ -371,8 +371,8 @@
           "country": "DE",
           "price": 202.93,
           "url": "https://www.chromeburner.com/eu/en/forma-terra-evo-low-brown-motorcycle-boots",
-          "inStock": null,
-          "note": "Gedaald van €231,92 gisteren naar €202,93; bruin; EU-webshop (Nederlands bedrijf, landcode als gisteren); btw-vermelding en voorraad per maat niet zichtbaar; verzendkosten niet vermeld"
+          "inStock": false,
+          "note": "Gijs gecontroleerd: €202,93 geldt niet voor maat 46/47; nog beschikbare maten zijn duurder"
         },
         {
           "shop": "Otto.de (verkoper FC-Moto)",
@@ -498,7 +498,7 @@
         },
         {
           "d": "2026-12-06",
-          "p": 202.93
+          "p": 208.42
         }
       ]
     },
