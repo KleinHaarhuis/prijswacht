@@ -3,7 +3,7 @@
 Een kleine app die prijzen volgt van producten in winkels in Nederland, België en Duitsland.
 
 - `index.html`, `sw.js`, `manifest.webmanifest`: de app zelf. Hij draait op GitHub Pages en is te installeren vanuit de browser.
-- `data/products.json`: je lijst met producten, gevonden prijzen en het prijsverloop. Claude werkt dit bestand dagelijks bij.
+- `data/products.json`: je lijst met producten, gevonden prijzen en het prijsverloop. Claude werkt dit bestand wekelijks bij.
 
 ## Aanzetten
 
