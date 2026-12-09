@@ -677,6 +677,21 @@
         }
       ],
       "checkedAt": "2026-12-07T07:10:36Z"
+    },
+    {
+      "id": "pmxgn4g1avjxl",
+      "name": "LG C5 55 inch",
+      "variant": "OLED55C5 (55 inch)",
+      "target": null,
+      "countries": [
+        "NL",
+        "BE",
+        "DE"
+      ],
+      "links": [],
+      "createdAt": "2026-12-09T21:28:44.590Z",
+      "offers": [],
+      "history": []
     }
   ]
 }
