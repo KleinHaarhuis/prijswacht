@@ -690,6 +690,84 @@
       ],
       "links": [],
       "createdAt": "2026-12-09T21:28:44.590Z",
+      "offers": [
+        {
+          "shop": "Otto",
+          "country": "DE",
+          "price": 899.0,
+          "url": "https://www.otto.de/p/lg-oled55c5elb-oled-fernseher-139-cm-55-zoll-4k-ultra-hd-smart-tv-C1968874089/",
+          "inStock": false,
+          "note": "OLED55C5ELB; 'leider ausverkauft'; verkoper niet vermeld; verzending gratis vanaf €59,95 (anders €4,95)"
+        },
+        {
+          "shop": "bol.com (Audiomix)",
+          "country": "NL",
+          "price": 999.0,
+          "url": "https://www.bol.com/nl/nl/p/lg-c5-oled55c56lb-55-inch-4k-oled-evo-2025/9300000229413535/",
+          "inStock": null,
+          "note": "OLED55C56LB (Benelux); verkoop door partner Audiomix; bestelbaar maar levertijd tijdelijk onbekend; adviesprijs €1.899; max 3 per klant"
+        },
+        {
+          "shop": "office-partner",
+          "country": "DE",
+          "price": 1051.58,
+          "url": "https://www.office-partner.de/lg-oled55c5elb-oled-evo-ai-smart-tv-138-8-cm-55-n2008258098",
+          "inStock": false,
+          "note": "OLED55C5ELB.AEUD; niet leverbaar en 'abgekündigt'; verzendkosten vanaf €59,90 extra"
+        },
+        {
+          "shop": "HelloTV",
+          "country": "NL",
+          "price": 1097.0,
+          "url": "https://www.hellotv.nl/product/lg-oled-evo-55c54la-2025",
+          "inStock": null,
+          "note": "OLED55C54LA.AEU; gratis bezorgd, volgende dag bij bestelling voor 21:00 (volgens Kieskeurig); 'korting aanvragen' mogelijk; voorraadstatus niet leesbaar"
+        },
+        {
+          "shop": "bol.com",
+          "country": "BE",
+          "price": 1099.0,
+          "url": "https://www.bol.com/be/fr/p/lg-c5-oled55c54la-55-pouces-4k-oled-evo-2025/9300000229180514/",
+          "inStock": true,
+          "note": "OLED55C54LA.AEU; verkoop door bol; voorraad bijna uitverkocht; gratis levering op afspraak, morgen in huis bij bestelling voor 23:59; adviesprijs €1.899"
+        },
+        {
+          "shop": "BCC",
+          "country": "NL",
+          "price": 1198.8,
+          "url": "https://www.bcc.nl/product/lg-oled-evo-c5-55c56lb-2025-smart-tvs-beeldgeluid-televisies-8806096361924",
+          "inStock": true,
+          "note": "OLED55C56LB; 'uiterlijk 2 weken leverbaar'; gratis verzending"
+        },
+        {
+          "shop": "Otto (Price-Guard)",
+          "country": "DE",
+          "price": 1266.85,
+          "url": "https://www.otto.de/p/lg-oled55c5elb-oled-fernseher-S04JJ0BO/?variationId=S09FI0PQ5R4U",
+          "inStock": false,
+          "note": "OLED55C5ELB; marketplace-verkoper Price-Guard; uitverkocht; plus verzendkosten"
+        }
+      ],
+      "history": [
+        {
+          "d": "2026-12-09",
+          "p": 999.0
+        }
+      ],
+      "checkedAt": "2026-12-09T21:33:40Z"
+    },
+    {
+      "id": "pmxgnaspht2p1",
+      "name": "LG C6 55 inch",
+      "variant": "OLED55C6 (55 inch)",
+      "target": null,
+      "countries": [
+        "NL",
+        "BE",
+        "DE"
+      ],
+      "links": [],
+      "createdAt": "2026-12-09T21:33:40.949Z",
       "offers": [],
       "history": []
     }
